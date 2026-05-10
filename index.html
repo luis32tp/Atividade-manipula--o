@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Atividades JavaScript</title>
+</head>
+<body>
+
+    <h1>Manipulação de Nomes</h1>
+    
+    <input type="text" id="inputNome" placeholder="Digite um nome">
+    <br><br>
+
+
+    <button onclick="adicionarAoFinal()">Adicionar ao Final</button>
+    <button onclick="adicionarNoInicio()">Adicionar no Início</button>
+    <button onclick="removerUltimo()">Remover Último</button>
+    <button onclick="removerPrimeiro()">Remover Primeiro</button>
+
+    <br><br>
+    
+<!-- ATV 5:-->
+    <button onclick="filtrarLongos()">Nomes > 5 letras (Filter)</button>
+    <button onclick="transformarMaiusculo()">Tudo em MAIÚSCULO (Map)</button>
+
+    <h3>Lista de Nomes:</h3>
+    <ul id="listaNomes"></ul>
+
+    <p id="contador"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
